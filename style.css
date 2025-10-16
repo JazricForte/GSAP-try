@@ -1,0 +1,47 @@
+
+.body {
+    background-color: antiquewhite;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 100px;
+}
+
+.box-wrapper {
+position: relative;
+margin: 20px 20px;
+display: inline-block;
+width: 140px;
+height: 140px; /* reserves vertical space for the absolutely positioned boxes */
+}
+
+.orangeBox,
+.blueBox, .yellowBox {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80px;
+  height: 80px;
+  border-radius: 20px;
+}
+
+.orangeBox {
+  background: orange;
+}
+
+.blueBox {
+  background: blue;
+}
+
+.yellowBox {
+  background: yellow;
+}
+
+
+.animateBtn, .animateBack {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
